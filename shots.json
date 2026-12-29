@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=aurora-1" },
+  { "name": "2-aim.jpg", "query": "?shot=aim&seed=aurora-1" },
+  { "name": "3-takeout.jpg", "query": "?shot=takeout&seed=aurora-1" },
+  { "name": "4-end.jpg", "query": "?shot=end&seed=aurora-1" }
+]
